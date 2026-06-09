@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Anshika 👋
 
-<!--
-**Anshika0502/Anshika0502** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend & Full Stack Developer focused on AI-powered applications and developer tools.
 
-Here are some ideas to get you started:
+## Tech Stack
+React • JavaScript • TypeScript • Node.js • Express • SQL • LangGraph • LangChain
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Multimodal AI Debugger
+- Full Stack Client Web Applications
+- Frontend Projects
+
+## Contact
+LinkedIn: 
+Email: anshikachaudhary1199@gmail.com
