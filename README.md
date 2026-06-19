@@ -11,5 +11,5 @@ React • JavaScript • TypeScript • Node.js • Express • SQL • LangGrap
 - Frontend Projects
 
 ## Contact
-LinkedIn: 
+LinkedIn: https://www.linkedin.com/in/anshika-chaudhary-bz5/
 Email: anshikachaudhary1199@gmail.com
